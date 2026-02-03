@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Reservar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<h2>Formulario de Reserva</h2>
+
+<form class="form" action="confirmacion.html">
+  <input type="text" placeholder="Nombre completo" required>
+  <input type="text" placeholder="Cédula" required>
+  <input type="date" required>
+  <input type="time" required>
+  <input type="number" placeholder="Número de personas" required>
+
+  <button type="submit" class="btn" onclick="confirmarReserva()">
+    Confirmar reserva
+  </button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
